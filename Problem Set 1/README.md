@@ -35,4 +35,3 @@ Each contribution averages the change from removing that fault first and last. R
 3. Check that the assertions pass, the order reconciliation has zero exceptions and the zero-trim row has zero revenue shortfall.
 4. For the separate module demonstration, run `python src/basket_metrics.py` from this directory.
 
-The relative links work when the notebook, appendix, README and source directory stay together. The AI appendix documents the use of ChatGPT across all four phases and the course restriction on Phases 1–3.
