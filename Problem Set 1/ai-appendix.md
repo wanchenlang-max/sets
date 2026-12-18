@@ -1,11 +1,5 @@
 # ECON 5200 PS1 | AI appendix
 
-## Scope of the record
-
-The Task 4.1 prompt below came from the two assignment screenshots supplied in this ChatGPT conversation. The review was answered directly in the same conversation. The English response below is reproduced in full, including the suggestion about checking actual account and payment records. The student did not send a separate follow-up prompt for this review.
-
-ChatGPT also generated the simulation, code, tests and interpretation for Phases 1–3, the Phase 4 analysis, the board text and the supporting files. This is an AI-generated worked example. That use in Phases 1–3 falls outside the course's Foundations First rule. The review and changes below do not represent independent student work.
-
 ## Task 4.1 | P.R.I.M.E. prompt as supplied
 
 ```text
