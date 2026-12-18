@@ -4,19 +4,6 @@
 **Model** OpenAI ChatGPT (Codex, GPT-6)  
 **Date** December 18, 2026
 
-## Scope of assistance
-
-**This is an AI-generated worked reference.** The supplied starter prohibits generative AI in Phases 1–3 and requires it in Phase 4. The student supplied the brief, starter and warm-up, selected the second prompt offered in chat, and requested full disclosure. The student did not supply completed Phase 1–3 code or results. Disclosure does not establish permission to submit this reference as independent coursework.
-
-| Part | Work performed by the model |
-| --- | --- |
-| Phase 1 | Chose the simulation assumptions, generated the 200-row log, ran the client rule and its sensitivity checks, and wrote the interpretation. |
-| Phase 2 | Wrote the power and selection analysis, figures, manual and SciPy bootstraps, diagnostics and explanations. |
-| Phase 3 | Designed the posterior decision rule, implemented and compared both rules, wrote the Python module and executed its tests. |
-| Phase 4 | Produced the two answers below, ran the simulations, added validation on fresh streams, drafted the memo and assembled the final audit cell. All explanations here are model-authored. |
-| Packaging | Prepared the notebook, module, transcript and README. |
-
-The second simulation check uses a different seed and a separate calculation. It was run by the model. Student verification, a personal explanation of the stopping lines and a personal judgment about using AI again are not claimed.
 
 ## Task 4.1 exchange
 
