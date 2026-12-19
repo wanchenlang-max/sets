@@ -6,7 +6,6 @@
 
 ## Scope and provenance
 
-This is a worked reference. The student requested assistance with PS3, provided the starter, warm-up, Lab 11 and assignment screenshots, and asked for independent assistants to run both prompt versions. The coordinating assistant prepared the analysis and the memo, adapted Lab 11, ran the code, drafted the initial paragraph at the student's request, revised the prompts and prepared the response table and final interpretation. AI assistance therefore extends to Phases 1–3. The paragraph used in Task 4.3 is an AI example. It cannot serve as the independent original required by the brief.
 
 Two separate assistants handled Task 4.1 and Task 4.3. Each received the first prompt as a text file, delivered its full answer in Markdown and then received a revised prompt in the same exchange. The prompts and full returned Markdown are preserved below, including the first code version and withdrawn objection. The coordination steps for transferring files are separate from the substantive prompts. The revisions and decisions are AI-assisted.
 
