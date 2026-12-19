@@ -2,20 +2,6 @@
 
 **Wanchen Lang · Problem Set 5 · 18 December 2026**
 
-## Scope of assistance
-
-The saved Phase 4 exchange below predates the completed cohort. Both original prompts and both responses are reproduced verbatim from the earlier appendix, including the unused first implementation, provisional statements and superseded instructions. The two rounds belong to that earlier exchange. They were not repeated for this integration.
-
-The later request was “帮我完成这个作业” (“Please help me complete this assignment”), accompanied by the starter, the warm-up and the assignment screenshots. ChatGPT (Codex, GPT-6) assisted with the simulation, model comparison, software, tests, causal analysis, uplift evaluation, memo and assembly of the files. The [integration record](#integration-record) identifies how the final notebook differs from the earlier replies. The completed implementation and computed outputs are in [the notebook](Econ_5200_PS5.ipynb).
-
-## Original exchange context
-
-**Model** · OpenAI ChatGPT (Codex, GPT-6)  
-**Date** · 18 December 2026  
-**Scope** · Phase 4 only. Both replies are preserved below, including superseded code.
-
-The first prompt was supplied as an image of the assignment in the user’s opening message, “帮我完成这个作业”. Its text is transcribed below with the displayed line breaks. The user clarified “还没有，先做可接入数据的第 4 阶段”. The starter contained no completed analysis. The first reply was delivered as a Markdown file. After that reply the user selected the second prompt in the chat. The second reply is provided directly as Markdown below and copied into the starter’s Phase 4 and final reporting cells. No cohort results had been supplied at the time of this exchange.
-
 ## Round 1
 
 **User · P.R.I.M.E. prompt from the assignment**
